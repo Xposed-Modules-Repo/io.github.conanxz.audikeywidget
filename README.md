@@ -5,7 +5,7 @@
 
 **不打开 App，直接在桌面看车况、一键解锁 / 上锁 / 寻车。**
 
-![四款小部件 · 真机截图](https://raw.githubusercontent.com/conanxz/AudiKeyWidget/main/docs/img/widgets_real.png)
+![四款小部件 · 真机截图](docs/img/widgets_real.png)
 
 模块寄生在奥智联自己的进程里，反射调用它原生层的蓝牙 SDK，不需重新登录、不抓包重放、不改系统。
 蓝牙控车不依赖网络；蓝牙不可用时才走云端。
